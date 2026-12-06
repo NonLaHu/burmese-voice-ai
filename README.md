@@ -240,3 +240,5 @@ If you are using the standard Linux Burmese keyboard (`mm` layout):
 - **Whisper:** [OpenAI Whisper Large v3 Turbo](https://huggingface.co/openai/whisper-large-v3-turbo) (MIT License).
 - **Nara Mini v1:** [YeeNyunn/nara-mini-v1](https://huggingface.co/YeeNyunn/nara-mini-v1) (Apache 2.0 License) - Kokoro-based Burmese and English speech synthesis.
 - **Kokoro:** [hexgrad/Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0 License).
+
+This toolkit's scripts and wrappers are licensed under the [MIT License](LICENSE).
